@@ -2,14 +2,22 @@
 	"name": "tailwind-instal",
 	"version": "1.0.0",
 	"description": "",
+	"keywords": [],
+	"homepage": "https://github.com/Darkfire1003/Shopping-Cart#readme",
+	"bugs": {
+		"url": "https://github.com/Darkfire1003/Shopping-Cart/issues"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Darkfire1003/Shopping-Cart.git"
+	},
+	"license": "ISC",
+	"author": "",
+	"type": "commonjs",
 	"main": "index.js",
 	"scripts": {
-		"tailwind": "npx @tailwindcss/cli -i ./docs/input.css -o ./docs/output.css --watch"
+		"tailwind": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch"
 	},
-	"keywords": [],
-	"author": "",
-	"license": "ISC",
-	"type": "commonjs",
 	"devDependencies": {
 		"@tailwindcss/cli": "^4.2.2",
 		"prettier": "3.8.1",

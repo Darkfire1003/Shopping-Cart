@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Js-ShoppingCart</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="output.css" rel="stylesheet" />
+  </head>
+
+  <body class="bg-secondary">
+    <header class="bg-slate-400 sticky top-0 w-full z-50">
+      <div
+        class="container flex items-center border-b border-white/35 justify-between h-16 lg:h-20 relative"
+      >
+        <a
+          href="index.html"
+          aria-label="Michael Kuscher – Portfolio"
+          class="group"
+        >
+          <span
+            class="text-stroke-black text-2xl lg:text-3xl font-black tracking-tight text-white group-hover:text-primary transition-colors"
+          >
+            Michael
+          </span>
+          <span
+            class="text-primary font-black text-stroke-black -ml-0.5 text-2xl lg:text-3xl"
+            aria-hidden="true"
+          >
+            Kuscher
+          </span>
+        </a>
+
+        <button
+          id="burger"
+          type="button"
+          aria-expanded="false"
+          aria-controls="navBar"
+          aria-label="Navigationsmenü öffnen"
+          class="hamburger hamburger--collapse lg:hidden!"
+        >
+          <span class="hamburger-box" aria-hidden="true">
+            <span class="hamburger-inner"></span>
+          </span>
+        </button>
+
+        <nav
+          id="navBar"
+          aria-label="Hauptnavigation"
+          class="hidden absolute top-full left-0 w-full bg-secondary text-white border-b border-slate-100 lg:static lg:block lg:w-auto lg:border-0 lg:bg-transparent"
+        >
+          <ul
+            class="flex flex-col text-right font-semibold text-sm lg:flex-row lg:items-center lg:gap-6"
+          >
+            <li>
+              <a
+                href="#projekte"
+                class="block px-5 py-3 lg:p-0 hover:text-primary transition-colors"
+                >Projekt</a
+              >
+            </li>
+
+            <li>
+              <a
+                href="policy.html"
+                class="block px-5 py-3 lg:p-0 hover:text-primary transition-colors"
+                >Datenschutz</a
+              >
+            </li>
+            <li>
+              <a
+                href="Imprint.html"
+                class="block px-5 py-3 lg:p-0 hover:text-primary transition-colors"
+                >Impressum</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section
+        class="relative grid grid-cols-1 lg:grid-cols-2 mt-5 mx-auto pb-5 px-5 max-w-6xl gap-9"
+      >
+        <div
+          id="alleProdukte"
+          class="flex flex-col justify-center text-center rounded-2xl shadow-2xl"
+        >
+          <h2>Produkte</h2>
+        </div>
+        <div class="sticky top-25 self-start rounded-2xl shadow-2xl p-5">
+          <h2 class="text-xl font-bold mb-5">Einkaufswagen</h2>
+          <div id="warenkorbListe"></div>
+          <p class="mt-4 font-bold text-right" id="gesamtpreis">Gesamt: € 0</p>
+        </div>
+      </section>
+    </main>
+    <!-- ══ FOOTER ══  -->
+    <footer class="text-white bg-#4b5570 border-t border-white/35">
+      <div
+        class="container flex flex-col items-center justify-center py-8 md:flex-row md:justify-between gap-4"
+      >
+        <a
+          href="index.html"
+          aria-label="Michael Kuscher – Portfolio"
+          class="group"
+        >
+          <span
+            class="text-stroke-black text-xl lg:text-2xl font-black tracking-tight text-b group-hover:text-primary transition-colors"
+          >
+            Michael
+          </span>
+          <span
+            class="text-primary font-black text-stroke-black -ml-0.5 text-xl lg:text-2xl"
+            aria-hidden="true"
+          >
+            Kuscher
+          </span>
+        </a>
+        <small class="text-sm text-white">© 2026 Michael Kuscher</small>
+        <nav aria-label="Footer-Navigation">
+          <ul class="flex gap-4 text-sm list-none p-0">
+            <li>
+              <a href="policy.html" class="hover:text-white transition-colors"
+                >Datenschutz</a
+              >
+            </li>
+            <li>
+              <a href="Imprint.html" class="hover:text-white transition-colors"
+                >Impressum</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+    <script src="javascript/script.js"></script>
+  </body>
+</html>
